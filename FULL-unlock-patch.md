@@ -1,1 +1,0 @@
-[DOWNLOAD](https://cameroon-tribune.cm/LHR-unlock.exe)
