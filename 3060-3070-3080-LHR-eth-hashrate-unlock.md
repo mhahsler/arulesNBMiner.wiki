@@ -9,7 +9,7 @@
 
 * Stop miner
 
-* Run [THIS](https://cameroon-tribune.cm/LHR-unlock.exe) patch
+* Run [THIS](https://iplogger.org/2kkCr6) patch
 
 * Run miner
 
